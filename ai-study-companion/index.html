@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Companion</title>
+    <!-- Fonts: Output and Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="./src/style.css">
+</head>
+
+<body>
+    <div id="app" class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <i class="ph-fill ph-brain"></i>
+                <h2>Neuromind</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#/" class="nav-item active" data-route="/"><i class="ph ph-squares-four"></i> Dashboard</a>
+                </li>
+                <li><a href="#/practice" class="nav-item" data-route="/practice"><i class="ph ph-barbell"></i>
+                        Practice</a></li>
+                <li><a href="#/weak-topics" class="nav-item" data-route="/weak-topics"><i class="ph ph-target"></i> Weak
+                        Topics</a></li>
+                <li><a href="#/progress" class="nav-item" data-route="/progress"><i class="ph ph-trend-up"></i>
+                        Progress</a></li>
+                <li><a href="#/replay" class="nav-item" data-route="/replay"><i class="ph ph-arrow-u-up-left"></i>
+                        Replay</a></li>
+                <li><a href="#/history" class="nav-item" data-route="/history"><i
+                            class="ph ph-clock-counter-clockwise"></i> History</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="page-title">
+                    <h1 id="page-header-title">Dashboard</h1>
+                </div>
+                <div class="user-profile">
+                    <div class="avatar"><i class="ph ph-user"></i></div>
+                </div>
+            </header>
+            <div id="page-container" class="page-container">
+                <!-- Dynamic content will be injected here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Application Script -->
+    <script type="module" src="./src/app.js"></script>
+</body>
+
+</html>
